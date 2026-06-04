@@ -14,7 +14,7 @@ while True:
         case 1:
             while True:
                 val1,val2=True,True
-                empID=101+len(employees)
+                empID=employees[-1]["id"] + 1 if len(employees)>0 else 101
                 empName=input("Nhập tên nhân viên: ").strip()
                 empSalary=int(input("Nhập lương nhân viên: "))
                 if len(empName)==0:
